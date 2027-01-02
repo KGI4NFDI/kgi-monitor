@@ -99,6 +99,11 @@
    "path": "runs/2027/01/2027-01-01T112154Z.json",
    "started": "2027-01-01T11:21:54Z",
    "trigger": "scheduled"
+  },
+  {
+   "path": "runs/2027/01/2027-01-02T103425Z.json",
+   "started": "2027-01-02T10:34:25Z",
+   "trigger": "scheduled"
   }
  ]
 }
